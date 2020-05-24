@@ -12,3 +12,6 @@ http://portal.chmi.cz/files/portal/docs/meteo/ok/denni_data/denni_data_cs_nove.h
   * Sunshine duration http://portal.chmi.cz/files/portal/docs/meteo/ok/denni_data/SSV-00.00/HTML/SSV_N_kraje.html
   * Average daily barometric pressure http://portal.chmi.cz/files/portal/docs/meteo/ok/denni_data/P-AVG/HTML/P-AVG_kraje.html
   * Average daily wind speed http://portal.chmi.cz/files/portal/docs/meteo/ok/denni_data/F-AVG/HTML/F_N_kraje.html
+
+* Region pages - e.g. http://portal.chmi.cz/files/portal/docs/meteo/ok/denni_data/T-AVG/HTML/praha.html include list of the stations, link to csv files by their codes and data availability
+  * Then particular station data can be found here: http://portal.chmi.cz/files/portal/docs/meteo/ok/denni_data/T-AVG/P1PKLE01_T_N.csv.zip
